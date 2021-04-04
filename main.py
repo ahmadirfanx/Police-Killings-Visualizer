@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import sys, random, csv
 import os, matplotlib, numpy as np
 from PyQt5 import QtWidgets, uic
